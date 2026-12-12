@@ -1,0 +1,26 @@
+STAR Method for Interview Answers
+
+The STAR method is a framework for answering
+behavioral interview questions.
+
+STAR stands for:
+
+Situation:
+Explain the background or context of the problem.
+
+Task:
+Describe the responsibility or challenge you faced.
+
+Action:
+Explain the specific actions you took to solve it.
+
+Result:
+Describe the outcome of your actions.
+Whenever possible, include measurable results.
+
+A good interview answer should be clear,
+structured, relevant, and concise.
+
+Avoid giving unrelated details.
+Focus on your own contribution and explain
+the impact of your work.

@@ -1,0 +1,4 @@
+__pycache__/
+communication_coach.db
+venv/
+chroma_db/

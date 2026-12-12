@@ -1,0 +1,34 @@
+How to Explain Technical Concepts in Interviews
+
+When explaining a technical concept, follow
+this structure:
+
+1. Definition:
+Start by explaining what the technology or
+concept means in simple language.
+
+2. Purpose:
+Explain why it is needed and what problem it solves.
+
+3. Working:
+Explain how it works internally.
+
+4. Example:
+Give a practical example from a real-world project.
+
+5. Benefits:
+Explain the advantages and use cases.
+
+For example, when explaining Terraform:
+
+Terraform is an Infrastructure as Code tool
+used to provision and manage infrastructure.
+
+It uses configuration files to define resources.
+
+Terraform compares the desired infrastructure
+with the actual infrastructure using its state
+and execution plan.
+
+For example, we can use Terraform to provision
+AWS EC2 instances, VPCs, and EKS clusters.
